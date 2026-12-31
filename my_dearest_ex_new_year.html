@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dearest Ex — A Little New Year Surprise</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--cream:#fff9df;--paper:#fffdf3;--gold:#e6b93f;--gold2:#f6d878;--ink:#76551a;--muted:#a98743}
+*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.48;background-image:radial-gradient(#e9c75b 1px,transparent 1.5px),radial-gradient(#f2d77e 1px,transparent 1.5px);background-size:37px 37px,59px 59px;background-position:0 0,18px 21px}
+.bows{position:fixed;inset:0;pointer-events:none;opacity:.2;font-size:25px;letter-spacing:30px;line-height:75px;overflow:hidden;z-index:0}
+.wrap{position:relative;z-index:1;width:min(100% - 28px,520px);margin:0 auto;padding:35px 0 55px;text-align:center}
+.brand{font-size:11px;letter-spacing:3px;font-weight:800;color:#c59b36;text-transform:uppercase;margin-bottom:18px}
+.card{background:rgba(255,253,243,.94);border:1px solid #f1df9f;border-radius:25px;padding:28px 23px;box-shadow:0 12px 35px #b88b251c;position:relative}
+h1,h2{font-family:'Playfair Display',serif;margin:8px 0 12px;color:#bd8d20}
+h1{font-size:clamp(29px,8vw,42px);line-height:1.12}h2{font-size:29px}
+p{line-height:1.75;font-size:14px;color:#80652c}
+.duck{font-size:66px;display:block;filter:drop-shadow(0 5px 4px #c89b3426);margin:2px auto 8px;animation:bob 2.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-7px) rotate(3deg)}}
+.small{font-size:12px;color:#ad8d4c}.dots{color:#e4bf53;letter-spacing:7px;margin:15px}
+.pin{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px auto 10px;max-width:285px}
+.pin button,.btn{border:1px solid #efd88d;background:linear-gradient(#fffef9,#fff5d4);color:#a77a19;border-radius:12px;padding:13px;font-weight:800;font-size:17px;cursor:pointer;box-shadow:0 3px 0 #ead28b;transition:.15s}
+.pin button:active,.btn:active{transform:translateY(2px);box-shadow:none}
+.display{letter-spacing:9px;font-size:22px;min-height:30px;color:#c89a2e;font-weight:800}
+.btn{font-size:13px;padding:13px 22px;border-radius:30px;background:linear-gradient(135deg,#ffe99a,#f5d05b);margin-top:14px}
+.btn:disabled{opacity:.55;cursor:default}
+.hidden{display:none!important}.message{background:#fffdf5;border:1px solid #f2e4b6;border-radius:18px;padding:22px 19px;text-align:left;white-space:pre-line;min-height:180px;font-size:14px;line-height:1.85;color:#775d2b}
+.progress{height:5px;background:#f5e8bc;border-radius:10px;margin:0 0 20px;overflow:hidden}.bar{height:100%;background:#e8bf4e;width:0;transition:width .3s}
+.heart{position:fixed;bottom:-30px;animation:float 8s linear infinite;pointer-events:none;z-index:0;opacity:.7}
+@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.footer{font-size:10px;color:#b79b5d;margin-top:30px}
+.end{font-size:45px}.error{color:#c56c4c;font-size:12px;min-height:18px;margin-top:7px}
+</style>
+</head>
+<body>
+<div class="bows">🎀　♡　✧　🎀　♡　✧　🎀　♡　✧　🎀　♡　✧　🎀</div>
+<main class="wrap">
+  <div class="brand">A tiny page made just for you ✧</div>
+  <section class="card" id="lock">
+    <span class="duck">🐥</span>
+    <h1>Hello, my dearest ex!</h1>
+    <p>I made a little surprise for you.<br>Enter the secret code to open it. ♡</p>
+    <div class="dots">✦　♡　✦</div>
+    <div class="display" id="display">••••</div>
+    <div class="pin" id="keypad">
+      <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+      <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+      <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+      <button data-key="clear">⌫</button><button data-key="0">0</button><button data-key="go">♡</button>
+    </div>
+    <div class="error" id="error"></div>
+    <p class="small">A little hint: the year we're welcoming.</p>
+  </section>
+
+  <section class="card hidden" id="story">
+    <div class="progress"><div class="bar" id="bar"></div></div>
+    <span class="duck" id="duck">🐥</span>
+    <h2 id="heading">Happy New Year!</h2>
+    <div class="message" id="message"></div>
+    <button class="btn" id="next">Next little surprise ♡</button>
+    <div class="small" id="count" style="margin-top:14px"></div>
+  </section>
+  <div class="footer">made with a little kindness, and lots of ✨</div>
+</main>
+<script>
+// Change this code if you'd like a different password.
+const SECRET_CODE = "2027";
+
+const pages = [
+ {title:"Happy New Year 2027!",duck:"🐥",text:"Happy New Year! ✨\n\nA new year is here, and I just wanted to send you a little message. I hope this year brings you peace, happiness, good health, and countless reasons to smile.\n\nMay the days ahead be gentle with you. ♡"},
+ {title:"A little thank you",duck:"🐤",text:"Thank you for being a part of my story.\n\nNo matter how things turned out between us, I can still appreciate the memories, the laughs, and the moments that once meant so much. I hope you know that those moments were real, and I will always wish you well."},
+ {title:"For the days ahead",duck:"🐥",text:"I hope you keep growing into the person you want to be.\n\nWhen life gets difficult, please remember to take a breath, rest when you need to, and be kind to yourself. You deserve good things, genuine people, and a happiness that feels peaceful."},
+ {title:"One last little reminder",duck:"💛",text:"Even if we're no longer what we used to be, I sincerely hope life treats you beautifully.\n\nI hope you achieve the things you've been dreaming of, meet people who value you, and find little reasons to be happy every day.\n\nTake care of yourself, okay?"},
+ {title:"Cheers to 2027!",duck:"🥂",text:"Here's to fresh starts, brighter days, and beautiful memories waiting to happen.\n\nThank you for being a chapter in my life. I wish you nothing but the best in this new year.\n\nWith warmth,\nSomeone who still wishes you well ♡"},
+ {title:"Always take care ♡",duck:"💛",text:"This is the end of my little surprise.\n\nWhatever the future holds, I hope you stay safe, healthy, and happy. Keep smiling, keep shining, and never forget how worthy you are of good things.\n\nHappy New Year, my dearest ex. ♡"}
+];
+let entered="";
+const display=document.getElementById('display');
+function refresh(){display.textContent=entered.padEnd(4,'•').split('').join(' ')}
+document.getElementById('keypad').addEventListener('click',e=>{
+ const key=e.target.dataset.key;if(!key)return;
+ if(key==='clear')entered=entered.slice(0,-1);
+ else if(key==='go'){unlock();return}
+ else if(entered.length<4)entered+=key;
+ refresh();if(entered.length===4)unlock();
+});
+function unlock(){
+ if(entered===SECRET_CODE){document.getElementById('lock').classList.add('hidden');document.getElementById('story').classList.remove('hidden');showPage();}
+ else{document.getElementById('error').textContent="Not quite! Try the year in the hint. ♡";entered="";refresh();}
+}
+let page=0;
+function showPage(){
+ const p=pages[page];document.getElementById('heading').textContent=p.title;document.getElementById('duck').textContent=p.duck;document.getElementById('message').textContent=p.text;
+ document.getElementById('bar').style.width=((page+1)/pages.length*100)+'%';
+ document.getElementById('count').textContent=`${page+1} of ${pages.length}`;
+ const next=document.getElementById('next');next.textContent=page===pages.length-1?'Replay ♡':'Next little surprise ♡';
+}
+document.getElementById('next').addEventListener('click',()=>{page=page===pages.length-1?0:page+1;showPage();});
+for(let i=0;i<15;i++){const h=document.createElement('span');h.className='heart';h.textContent=['♡','✦','🎀','💛'][i%4];h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(h)}
+</script>
+</body>
+</html>
