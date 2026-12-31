@@ -3,101 +3,193 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Dearest Ex — A Little New Year Surprise</title>
+<meta name="theme-color" content="#fff8df">
+<title>My Dearest Ex ♡</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
-:root{--cream:#fff9df;--paper:#fffdf3;--gold:#e6b93f;--gold2:#f6d878;--ink:#76551a;--muted:#a98743}
-*{box-sizing:border-box} body{margin:0;min-height:100vh;font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--cream);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.48;background-image:radial-gradient(#e9c75b 1px,transparent 1.5px),radial-gradient(#f2d77e 1px,transparent 1.5px);background-size:37px 37px,59px 59px;background-position:0 0,18px 21px}
-.bows{position:fixed;inset:0;pointer-events:none;opacity:.2;font-size:25px;letter-spacing:30px;line-height:75px;overflow:hidden;z-index:0}
-.wrap{position:relative;z-index:1;width:min(100% - 28px,520px);margin:0 auto;padding:35px 0 55px;text-align:center}
-.brand{font-size:11px;letter-spacing:3px;font-weight:800;color:#c59b36;text-transform:uppercase;margin-bottom:18px}
-.card{background:rgba(255,253,243,.94);border:1px solid #f1df9f;border-radius:25px;padding:28px 23px;box-shadow:0 12px 35px #b88b251c;position:relative}
-h1,h2{font-family:'Playfair Display',serif;margin:8px 0 12px;color:#bd8d20}
-h1{font-size:clamp(29px,8vw,42px);line-height:1.12}h2{font-size:29px}
-p{line-height:1.75;font-size:14px;color:#80652c}
-.duck{font-size:66px;display:block;filter:drop-shadow(0 5px 4px #c89b3426);margin:2px auto 8px;animation:bob 2.5s ease-in-out infinite}
+:root{--cream:#fff8df;--paper:#fffdf5;--gold:#e5bb4b;--gold-dark:#a87919;--ink:#705323;--muted:#a78b50;--line:#f0dfaa}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:'DM Sans',sans-serif;color:var(--ink);background:radial-gradient(ellipse at 15% 10%,#fffef4 0,transparent 38%),radial-gradient(ellipse at 90% 80%,#f9e9b7 0,transparent 35%),var(--cream);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;background-image:radial-gradient(#dfbd5a 1px,transparent 1.5px),radial-gradient(#f0d98e 1px,transparent 1.5px);background-size:39px 39px,67px 67px;background-position:0 0,18px 21px}
+.decor{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.23;font-size:22px;line-height:78px;letter-spacing:22px;overflow:hidden;word-break:break-all}
+.wrap{position:relative;z-index:1;width:min(100% - 30px,540px);margin:auto;padding:34px 0 50px;text-align:center}
+.brand{font-size:10px;letter-spacing:3px;font-weight:800;color:#b99135;text-transform:uppercase;margin-bottom:17px}
+.card{background:rgba(255,253,245,.94);border:1px solid var(--line);border-radius:27px;padding:27px 23px;box-shadow:0 16px 42px #98701b16;position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;top:12px;left:14px;right:14px;height:1px;background:linear-gradient(90deg,transparent,#efd995,transparent)}
+h1,h2{font-family:'Playfair Display',serif;color:#b98922;margin:8px 0 12px}
+h1{font-size:clamp(30px,8vw,43px);line-height:1.13}h2{font-size:clamp(26px,7vw,33px)}
+p{line-height:1.8;font-size:14px;color:#806632}
+.duck{font-size:65px;display:block;margin:3px auto 9px;filter:drop-shadow(0 6px 5px #c89b3424);animation:bob 2.7s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-7px) rotate(3deg)}}
-.small{font-size:12px;color:#ad8d4c}.dots{color:#e4bf53;letter-spacing:7px;margin:15px}
-.pin{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:20px auto 10px;max-width:285px}
-.pin button,.btn{border:1px solid #efd88d;background:linear-gradient(#fffef9,#fff5d4);color:#a77a19;border-radius:12px;padding:13px;font-weight:800;font-size:17px;cursor:pointer;box-shadow:0 3px 0 #ead28b;transition:.15s}
+.small{font-size:11px;color:#ad9258}.ornament{color:#dfbd5a;letter-spacing:8px;margin:15px 0}
+.pin{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:19px auto 10px;max-width:290px}
+.pin button,.btn{border:1px solid #ecd58e;background:linear-gradient(145deg,#fffef9,#fff2c9);color:#9d741c;border-radius:13px;padding:13px;font-weight:800;cursor:pointer;box-shadow:0 3px 0 #e9d28c;transition:transform .15s,box-shadow .15s,filter .15s}
+.pin button{font-size:17px}.pin button:hover,.btn:hover{filter:brightness(1.025);transform:translateY(-1px)}
 .pin button:active,.btn:active{transform:translateY(2px);box-shadow:none}
-.display{letter-spacing:9px;font-size:22px;min-height:30px;color:#c89a2e;font-weight:800}
-.btn{font-size:13px;padding:13px 22px;border-radius:30px;background:linear-gradient(135deg,#ffe99a,#f5d05b);margin-top:14px}
-.btn:disabled{opacity:.55;cursor:default}
-.hidden{display:none!important}.message{background:#fffdf5;border:1px solid #f2e4b6;border-radius:18px;padding:22px 19px;text-align:left;white-space:pre-line;min-height:180px;font-size:14px;line-height:1.85;color:#775d2b}
-.progress{height:5px;background:#f5e8bc;border-radius:10px;margin:0 0 20px;overflow:hidden}.bar{height:100%;background:#e8bf4e;width:0;transition:width .3s}
-.heart{position:fixed;bottom:-30px;animation:float 8s linear infinite;pointer-events:none;z-index:0;opacity:.7}
-@keyframes float{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
-.footer{font-size:10px;color:#b79b5d;margin-top:30px}
-.end{font-size:45px}.error{color:#c56c4c;font-size:12px;min-height:18px;margin-top:7px}
+.display{letter-spacing:10px;font-size:23px;min-height:32px;color:#c3972f;font-weight:800}
+.btn{font-size:13px;padding:13px 21px;border-radius:30px;background:linear-gradient(135deg,#ffedaa,#f2ce62);margin-top:14px}
+.btn.secondary{background:#fffdf5;border-color:#ead9a8;box-shadow:none}
+.btn:focus-visible,.pin button:focus-visible{outline:3px solid #c99d37;outline-offset:3px}
+.hidden{display:none!important}
+.message{background:#fffdf8;border:1px solid #f1e4bd;border-radius:18px;padding:22px 20px;text-align:left;white-space:pre-line;min-height:170px;font-size:14px;line-height:1.9;color:#765d31}
+.progress{height:5px;background:#f3e8c5;border-radius:10px;margin:0 0 21px;overflow:hidden}
+.bar{height:100%;background:linear-gradient(90deg,#e7bf51,#f4d982);width:0;transition:width .45s ease}
+.page-in{animation:pageIn .55s ease both}
+@keyframes pageIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.nav{display:flex;justify-content:center;gap:9px;flex-wrap:wrap}
+.error{color:#bd7053;font-size:12px;min-height:18px;margin-top:8px}
+.footer{font-size:10px;color:#b79b5d;margin-top:25px}
+.floating{position:fixed;bottom:-35px;animation:floatUp linear forwards;pointer-events:none;z-index:0;opacity:.72}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+/* Special closing letter */
+.final-page{padding:27px 19px 25px;background:linear-gradient(160deg,#fffef9,#fff7dc)}
+.final-page .final-content{opacity:0;transform:translateY(18px);animation:letterReveal 1.2s .18s ease forwards}
+@keyframes letterReveal{to{opacity:1;transform:translateY(0)}}
+.final-heart{font-size:47px;display:block;margin:3px auto 9px;animation:heartBeat 1.8s 1.2s ease-in-out infinite}
+@keyframes heartBeat{0%,100%{transform:scale(1)}14%{transform:scale(1.12)}28%{transform:scale(1)}}
+.letter{max-width:410px;margin:15px auto 0;text-align:left;line-height:1.9;font-size:14px;color:#765d31}
+.letter p{margin:0 0 13px}
+.signature{font-family:'Playfair Display',serif;font-size:20px;color:#b98922;text-align:center;margin:19px 0 4px}
+.invite{margin:20px 0 0;padding:17px 14px;border:1px solid #efdfae;border-radius:18px;background:#fffdf7}
+.invite strong{font-family:'Playfair Display',serif;color:#aa7e20;font-size:19px}
+.reply{min-height:18px;margin:12px 0 0;font-size:12px;color:#98752c;line-height:1.7}
+.sparkle{display:inline-block;animation:twinkle 2s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.35;transform:scale(.8)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="bows">🎀　♡　✧　🎀　♡　✧　🎀　♡　✧　🎀　♡　✧　🎀</div>
+<div class="decor">🎀　♡　✧　🎀　♡　✧　🎀　♡　✧　🎀　♡　✧　🎀</div>
 <main class="wrap">
-  <div class="brand">A tiny page made just for you ✧</div>
+  <div class="brand">A little note from my heart <span class="sparkle">✧</span></div>
+
   <section class="card" id="lock">
     <span class="duck">🐥</span>
-    <h1>Hello, my dearest ex!</h1>
-    <p>I made a little surprise for you.<br>Enter the secret code to open it. ♡</p>
-    <div class="dots">✦　♡　✦</div>
-    <div class="display" id="display">••••</div>
-    <div class="pin" id="keypad">
-      <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
-      <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
-      <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
-      <button data-key="clear">⌫</button><button data-key="0">0</button><button data-key="go">♡</button>
+    <h1>For My Dearest Ex</h1>
+    <p>I made something small for you.<br>Take your time and open it when you're ready. ♡</p>
+    <div class="ornament">✦　♡　✦</div>
+    <div class="display" id="display" aria-live="polite">• • • •</div>
+    <div class="pin" id="keypad" aria-label="Enter four digit code">
+      <button type="button" data-key="1">1</button><button type="button" data-key="2">2</button><button type="button" data-key="3">3</button>
+      <button type="button" data-key="4">4</button><button type="button" data-key="5">5</button><button type="button" data-key="6">6</button>
+      <button type="button" data-key="7">7</button><button type="button" data-key="8">8</button><button type="button" data-key="9">9</button>
+      <button type="button" data-key="clear" aria-label="Delete last digit">⌫</button><button type="button" data-key="0">0</button><button type="button" data-key="go" aria-label="Unlock">♡</button>
     </div>
-    <div class="error" id="error"></div>
-    <p class="small">Can you guess? It's the year you were born. 🤍</p>
+    <div class="error" id="error" aria-live="polite"></div>
+    <p class="small">A little hint: the year we're welcoming. ✨</p>
   </section>
 
-  <section class="card hidden" id="story">
+  <section class="card hidden" id="story" aria-live="polite">
     <div class="progress"><div class="bar" id="bar"></div></div>
-    <span class="duck" id="duck">🐥</span>
-    <h2 id="heading">Happy New Year!</h2>
-    <div class="message" id="message"></div>
-    <button class="btn" id="next">Next little surprise ♡</button>
+    <div id="pageContent" class="page-in">
+      <span class="duck" id="duck">🐥</span>
+      <h2 id="heading">Happy New Year!</h2>
+      <div class="message" id="message"></div>
+    </div>
+    <div class="nav">
+      <button class="btn secondary hidden" id="back" type="button">← Previous</button>
+      <button class="btn" id="next" type="button">Next little surprise ♡</button>
+    </div>
     <div class="small" id="count" style="margin-top:14px"></div>
   </section>
-  <div class="footer">made with a little kindness, and lots of ✨</div>
+  <div class="footer">made with kindness, memories & a little hope ♡</div>
 </main>
 <script>
-// Change this code if you'd like a different password.
-const SECRET_CODE = "2004";
+const SECRET_CODE = "2027"; // Change this to set another 4-digit password.
 
 const pages = [
- {title:"Happy New Year 2027!",duck:"🐥",text:"Happy New Year! ✨\n\nA new year is here, and I just wanted to send you a little message. I hope this year brings you peace, happiness, good health, and countless reasons to smile.\n\nMay the days ahead be gentle with you. ♡"},
- {title:"A little thank you",duck:"🐤",text:"Thank you for being a part of my story.\n\nNo matter how things turned out between us, I can still appreciate the memories, the laughs, and the moments that once meant so much. I hope you know that those moments were real, and I will always wish you well."},
- {title:"For the days ahead",duck:"🐥",text:"I hope you keep growing into the person you want to be.\n\nWhen life gets difficult, please remember to take a breath, rest when you need to, and be kind to yourself. You deserve good things, genuine people, and a happiness that feels peaceful."},
- {title:"One last little reminder",duck:"💛",text:"Even if we're no longer what we used to be, I sincerely hope life treats you beautifully.\n\nI hope you achieve the things you've been dreaming of, meet people who value you, and find little reasons to be happy every day.\n\nTake care of yourself, okay?"},
- {title:"Cheers to 2027!",duck:"🥂",text:"Here's to fresh starts, brighter days, and beautiful memories waiting to happen.\n\nThank you for being a chapter in my life. I wish you nothing but the best in this new year.\n\nWith warmth,\nSomeone who still wishes you well ♡"},
- {title:"Always take care ♡",duck:"💛",text:"This is the end of my little surprise.\n\nWhatever the future holds, I hope you stay safe, healthy, and happy. Keep smiling, keep shining, and never forget how worthy you are of good things.\n\nHappy New Year, my dearest ex. ♡"}
+ {title:"Happy New Year 2027!",duck:"🐥",text:"Happy New Year! ✨\n\nA new year is here, and I wanted to send you a little message. I hope this year brings you peace, happiness, good health, and countless reasons to smile.\n\nMay the days ahead be gentle with you. ♡"},
+ {title:"A Little Thank You",duck:"🐤",text:"Thank you for being a part of my story.\n\nNo matter how things turned out between us, I still appreciate the memories, the laughs, and the moments that once meant so much. Those moments were real to me, and I will always be grateful that they happened.\n\nSome people leave a mark on our hearts, and you are one of those people."},
+ {title:"Things I Hope for You",duck:"🌼",text:"I hope you keep growing into the person you want to be.\n\nWhen life gets difficult, please remember to take a breath, rest when you need to, and be kind to yourself. You deserve genuine people, peaceful days, and a happiness that doesn't ask you to pretend.\n\nPlease look after yourself, okay?"},
+ {title:"If I Could Say One Thing",duck:"💛",text:"I know things may not be the same between us anymore. I won't pretend that everything was perfect, and I know there may be things we both wish had gone differently.\n\nBut I want you to know that what we shared mattered to me. I still remember the good parts, and I hope you can remember them with a smile too.\n\nI'm not writing this to pressure you. I just wanted to be honest about what is in my heart."},
+ {title:"A New Year, A New Hope",duck:"🥂",text:"Here's to fresh starts, softer days, and beautiful things waiting ahead.\n\nWhatever happens, I sincerely wish you the best. And if life ever gives us another chance to understand each other better, I hope we meet that moment with honesty, patience, and kinder hearts.\n\nSome doors don't need to be forced open. If one day you want to talk, I'd be glad to listen."},
+ {title:"One Last Little Letter",duck:"💗",final:true}
 ];
-let entered="";
-const display=document.getElementById('display');
-function refresh(){display.textContent=entered.padEnd(4,'•').split('').join(' ')}
-document.getElementById('keypad').addEventListener('click',e=>{
+
+let entered = "";
+let page = 0;
+const display = document.getElementById("display");
+function refresh(){display.textContent = entered ? entered.split("").map(()=>"●").concat(Array(4-entered.length).fill("•")).join(" ") : "• • • •";}
+function unlock(){
+ if(entered===SECRET_CODE){
+  document.getElementById("lock").classList.add("hidden");
+  document.getElementById("story").classList.remove("hidden");
+  page=0;showPage();window.scrollTo({top:0,behavior:"smooth"});
+ }else{
+  document.getElementById("error").textContent="That code isn't quite right. Try the year in the hint. ♡";
+  entered="";refresh();
+ }
+}
+document.getElementById("keypad").addEventListener("click",e=>{
  const key=e.target.dataset.key;if(!key)return;
- if(key==='clear')entered=entered.slice(0,-1);
- else if(key==='go'){unlock();return}
+ if(key==="clear")entered=entered.slice(0,-1);
+ else if(key==="go"){unlock();return}
  else if(entered.length<4)entered+=key;
  refresh();if(entered.length===4)unlock();
 });
-function unlock(){
- if(entered===SECRET_CODE){document.getElementById('lock').classList.add('hidden');document.getElementById('story').classList.remove('hidden');showPage();}
- else{document.getElementById('error').textContent="Not quite! Try the year in the hint. ♡";entered="";refresh();}
+document.addEventListener("keydown",e=>{
+ if(document.getElementById("lock").classList.contains("hidden"))return;
+ if(/^\d$/.test(e.key)&&entered.length<4)entered+=e.key;
+ else if(e.key==="Backspace")entered=entered.slice(0,-1);
+ else if(e.key==="Enter"){unlock();return}
+ refresh();if(entered.length===4)unlock();
+});
+function renderFinal(){
+ return `<div class="final-page">
+  <div class="final-content">
+   <span class="final-heart">💗</span>
+   <div class="small" style="letter-spacing:3px;text-align:center">A NOTE I WANTED YOU TO READ</div>
+   <h2 style="text-align:center;margin-top:9px">Thank You, and…</h2>
+   <div class="letter">
+    <p>First of all, thank you. Thank you for the memories, the little moments, the laughter, and for once being someone so special in my life.</p>
+    <p>I know we have our own stories, our mistakes, and things that didn't go the way we hoped. I'm not asking you to forget any of that, and I'm not expecting you to make a decision just because you read this.</p>
+    <p>The truth is, a part of me still misses you. I miss having you around, talking about random things, sharing little updates, and knowing that I had someone like you to turn to.</p>
+    <p>If there is still a little space in your heart for us, I would love the chance to talk again — slowly, honestly, and without rushing anything. Maybe we could understand each other better this time and see whether we can build something healthier together.</p>
+    <p>But if you need time, or if your heart is somewhere else, I will respect that too. Your happiness matters to me, even if the path doesn't lead back to me.</p>
+    <p>Whatever your answer may be, please know that I am thankful for you. I genuinely hope this year is kind to you.</p>
+   </div>
+   <div class="signature">With all my sincerity, ♡</div>
+   <div class="invite">
+    <strong>Would you be open to talking again someday?</strong>
+    <p class="small" style="margin:7px 0 2px">No pressure. Just an honest question.</p>
+    <div class="nav">
+     <button class="btn" type="button" id="talkBtn">Maybe we can talk ♡</button>
+     <button class="btn secondary" type="button" id="timeBtn">I need some time</button>
+    </div>
+    <div class="reply" id="reply" aria-live="polite"></div>
+   </div>
+   <p style="text-align:center;margin:18px 0 0;color:#a4864a">Happy New Year, my dearest ex. ✨</p>
+  </div>
+ </div>`;
 }
-let page=0;
 function showPage(){
- const p=pages[page];document.getElementById('heading').textContent=p.title;document.getElementById('duck').textContent=p.duck;document.getElementById('message').textContent=p.text;
- document.getElementById('bar').style.width=((page+1)/pages.length*100)+'%';
- document.getElementById('count').textContent=`${page+1} of ${pages.length}`;
- const next=document.getElementById('next');next.textContent=page===pages.length-1?'Replay ♡':'Next little surprise ♡';
+ const p=pages[page],content=document.getElementById("pageContent");
+ content.classList.remove("page-in");void content.offsetWidth;content.classList.add("page-in");
+ if(p.final){
+  content.innerHTML=renderFinal();
+  document.getElementById("talkBtn").addEventListener("click",()=>document.getElementById("reply").textContent="That means a lot. Whenever you're ready, I'd be happy to listen. ♡");
+  document.getElementById("timeBtn").addEventListener("click",()=>document.getElementById("reply").textContent="Of course. Take all the time you need. I'll respect your space. 💛");
+ }else{
+  content.innerHTML=`<span class="duck">${p.duck}</span><h2>${p.title}</h2><div class="message">${p.text}</div>`;
+ }
+ document.getElementById("bar").style.width=((page+1)/pages.length*100)+"%";
+ document.getElementById("count").textContent=`${page+1} of ${pages.length}`;
+ document.getElementById("back").classList.toggle("hidden",page===0);
+ document.getElementById("next").textContent=page===pages.length-1?"Start again ♡":"Next little surprise ♡";
+ document.getElementById("next").classList.toggle("hidden",page===pages.length-1);
 }
-document.getElementById('next').addEventListener('click',()=>{page=page===pages.length-1?0:page+1;showPage();});
-for(let i=0;i<15;i++){const h=document.createElement('span');h.className='heart';h.textContent=['♡','✦','🎀','💛'][i%4];h.style.left=(Math.random()*100)+'%';h.style.animationDelay=(Math.random()*8)+'s';h.style.fontSize=(12+Math.random()*18)+'px';document.body.appendChild(h)}
+document.getElementById("next").addEventListener("click",()=>{if(page<pages.length-1)page++;showPage();window.scrollTo({top:0,behavior:"smooth"});});
+document.getElementById("back").addEventListener("click",()=>{if(page>0)page--;showPage();window.scrollTo({top:0,behavior:"smooth"});});
+document.getElementById("next").insertAdjacentHTML("afterend",'<button class="btn hidden" id="replay" type="button">Replay from the beginning ↻</button>');
+document.getElementById("replay").addEventListener("click",()=>{page=0;showPage();window.scrollTo({top:0,behavior:"smooth"});});
+const originalShowPage=showPage;
+showPage=function(){originalShowPage();document.getElementById("replay").classList.toggle("hidden",page!==pages.length-1);};
+function floatDecor(){
+ const h=document.createElement("span");h.className="floating";h.textContent=["♡","✦","🎀","💛"][Math.floor(Math.random()*4)];
+ h.style.left=Math.random()*100+"vw";h.style.fontSize=12+Math.random()*18+"px";h.style.animationDuration=7+Math.random()*5+"s";
+ document.body.appendChild(h);setTimeout(()=>h.remove(),12500);
+}
+setInterval(floatDecor,1050);
 </script>
 </body>
 </html>
